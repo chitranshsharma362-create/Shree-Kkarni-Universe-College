@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Gallery | Shree Karni Universe College</title>
+
+    <link rel="stylesheet" href="components/head-foot.css">
+    <link rel="stylesheet" href="events.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <section class="events-hero">
+        <div class="events-hero-overlay"></div>
+
+        <div class="events-hero-content">
+            <span class="events-tag">LIFE AT SKUC</span>
+            <h1>Events & <span>Gallery</span></h1>
+
+            <p>
+                Explore the memorable moments, celebrations, achievements
+                and experiences of our college community.
+            </p>
+
+            <div class="events-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <a href="programes.html">Programmes</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>Events</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="events-intro">
+        <div class="events-intro-content">
+            <span class="section-tag">OUR MEMORIES</span>
+            <h2>Every Moment Has a <span>Story</span></h2>
+
+            <p>
+                From cultural celebrations to academic achievements,
+                every event at Shree Karni Universe College creates
+                unforgettable memories. Explore our collection of
+                photographs and relive these special moments.
+            </p>
+        </div>
+
+        <div class="events-stats">
+            <div class="event-stat">
+                <i class="fa-solid fa-images"></i>
+                <h3>Memories</h3>
+                <p>Captured Moments</p>
+            </div>
+
+            <div class="event-stat">
+                <i class="fa-solid fa-calendar-days"></i>
+                <h3>Events</h3>
+                <p>College Celebrations</p>
+            </div>
+
+            <div class="event-stat">
+                <i class="fa-solid fa-users"></i>
+                <h3>Community</h3>
+                <p>Student Experiences</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="events-gallery-section" id="gallery">
+        <div class="gallery-heading">
+            <span class="section-tag">EXPLORE OUR GALLERY</span>
+            <h2>Our College <span>Gallery</span></h2>
+
+            <p>
+                Explore every celebration, event and memorable moment
+                from our college campus.
+            </p>
+        </div>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fa-solid fa-border-all"></i>
+                All Photos
+            </button>
+
+            <button class="filter-btn" data-filter="cultural">
+                Cultural Events
+            </button>
+
+            <button class="filter-btn" data-filter="freshers">
+                Freshers
+            </button>
+
+            <button class="filter-btn" data-filter="farewell">
+                Farewell
+            </button>
+
+            <button class="filter-btn" data-filter="seminars">
+                Seminars & Workshops
+            </button>
+
+            <button class="filter-btn" data-filter="activities">
+                College Activities
+            </button>
+        </div>
+
+        <div class="gallery-info">
+            <p id="galleryCount">Loading photos...</p>
+
+            <span>
+                <i class="fa-solid fa-camera"></i>
+                College Memories
+            </span>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+
+        <div class="gallery-empty" id="galleryEmpty" hidden>
+            <i class="fa-regular fa-images"></i>
+            <h3>No Photos Found</h3>
+            <p>No photographs are available in this category yet.</p>
+        </div>
+    </section>
+
+    <div class="gallery-lightbox" id="galleryLightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Preview" id="lightboxImage">
+
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <span id="lightboxCounter"></span>
+            </div>
+        </div>
+
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="components/components.js"></script>
+    <script src="events.js"></script>
+
+</body>
+</html>

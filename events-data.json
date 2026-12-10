@@ -1,0 +1,77 @@
+{
+    "categories": [
+        {
+            "id": "cultural",
+            "title": "Cultural Events",
+            "photos": [
+                "images/events/cultural/photo (1).png",
+                "images/events/cultural/photo (2).png",
+                "images/events/cultural/photo (3).png",
+                "images/events/cultural/photo (4).png",
+                "images/events/cultural/photo (5).png",
+                "images/events/cultural/photo (6).png",
+                "images/events/cultural/photo (7).png",
+                "images/events/cultural/photo (8).png",
+                "images/events/cultural/photo (9).png"
+            ]
+        },
+        {
+            "id": "freshers",
+            "title": "Freshers Party",
+            "photos": [
+                "images/events/freshers/photo (1).png",
+                "images/events/freshers/photo (2).png",
+                "images/events/freshers/photo (3).png",
+                "images/events/freshers/photo (4).png",
+                "images/events/freshers/photo (5).png",
+                "images/events/freshers/photo (6).png",
+                "images/events/freshers/photo (7).png",
+                "images/events/freshers/photo (8).png",
+                "images/events/freshers/photo (9).png",
+                "images/events/freshers/photo (10).png",
+                "images/events/freshers/photo (11).png",
+                "images/events/freshers/photo (12).png",
+                "images/events/freshers/photo (13).png"
+            ]
+        },
+        {
+            "id": "farewell",
+            "title": "Farewell",
+            "photos": [
+                "images/events/farewell/photo (1).png",
+                "images/events/farewell/photo (2).png",
+                "images/events/farewell/photo (3).png",
+                "images/events/farewell/photo (4).png",
+                "images/events/farewell/photo (5).png",
+                "images/events/farewell/photo (6).png",
+                "images/events/farewell/photo (7).png",
+                "images/events/farewell/photo (8).png",
+                "images/events/farewell/photo (9).png",
+                "images/events/farewell/photo (10).png"
+                
+            ]
+        },
+        {
+            "id": "seminars",
+            "title": "Seminars & Workshops",
+            "photos": [
+                "images/events/seminars/photo (1).png",
+                "images/events/seminars/photo (2).png",
+                "images/events/seminars/photo (3).png",
+                "images/events/seminars/photo (4).png",
+                "images/events/seminars/photo (5).png",
+                "images/events/seminars/photo (6).png"
+                
+            ]
+        },
+        {
+            "id": "activities",
+            "title": "College Activities",
+            "photos": [
+                "images/events/activities/photo (1).png",
+                "images/events/activities/photo (2).png",
+                "images/events/activities/photo (3).png"
+            ]
+        }
+    ]
+}

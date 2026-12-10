@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>News & Media | Shree Karni Universe College</title>
+
+    <link rel="stylesheet" href="components/head-foot.css">
+    <link rel="stylesheet" href="news.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+
+    <!-- HERO SECTION -->
+    <section class="news-hero">
+
+        <div class="news-hero-content">
+
+            <span class="news-tag">
+                <i class="fa-solid fa-newspaper"></i>
+                NEWS & MEDIA
+            </span>
+
+            <h1>College <span>In The News</span></h1>
+
+            <p>
+                Explore the achievements, events and milestones of
+                Shree Karni Universe College featured in newspapers.
+            </p>
+
+            <div class="news-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right"></i>
+                <span>News & Media</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWS GALLERY -->
+    <section class="news-gallery-section">
+
+        <div class="news-container">
+
+            <div class="news-heading">
+
+                <span class="news-section-tag">
+                    <i class="fa-solid fa-newspaper"></i>
+                    MEDIA RECOGNITION
+                </span>
+
+                <h2>Our College <span>In Newspapers</span></h2>
+
+                <p>
+                    A collection of newspaper cuttings highlighting
+                    our college's activities and achievements.
+                </p>
+
+            </div>
+
+
+            <div class="news-gallery-info">
+                <span id="newsCount">Loading newspaper cuttings...</span>
+            </div>
+
+
+            <div class="news-gallery" id="newsGallery"></div>
+
+
+            <div class="news-empty" id="newsEmpty" hidden>
+
+                <i class="fa-regular fa-newspaper"></i>
+
+                <h3>No Newspaper Images Found</h3>
+
+                <p>Newspaper images will appear here.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIGHTBOX -->
+    <div class="news-lightbox" id="newsLightbox">
+
+        <button class="news-lightbox-close" id="newsLightboxClose">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="news-lightbox-nav news-prev" id="newsPrev">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="news-lightbox-content">
+
+            <img src="" alt="Newspaper Cutting" id="newsLightboxImage">
+
+            <span id="newsLightboxCounter"></span>
+
+        </div>
+
+        <button class="news-lightbox-nav news-next" id="newsNext">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+
+    <script src="components/components.js"></script>
+    <script src="news.js"></script>
+
+</body>
+
+</html>

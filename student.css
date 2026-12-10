@@ -1,0 +1,865 @@
+:root {
+    --student-primary: #b51218;
+    --student-dark: #850d13;
+    --student-blue: #174a8b;
+    --student-text: #33343a;
+    --student-muted: #707782;
+    --student-light: #f7f8fc;
+    --student-white: #ffffff;
+}
+
+.student-hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Four Images */
+
+.student-hero-gallery {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    overflow: hidden;
+}
+
+.student-hero-photo {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.student-hero-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    opacity: 0.35;
+    transform: scale(1.05);
+    transition: opacity 1.2s ease, transform 5s ease;
+}
+
+.student-hero-photo.active img {
+    opacity: 1;
+    transform: scale(1.12);
+}
+
+@media (max-width: 550px) {
+    .student-hero-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+}
+/* Dark Overlay */
+
+.student-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        115deg,
+        rgba(46, 42, 42, 0.295),
+        rgba(54, 55, 56, 0.288),
+        rgba(36, 12, 17, 0.329)
+    );
+}
+
+/* Decorative Circle */
+
+.student-hero::after {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    right: 8%;
+    bottom: -190px;
+    border: 65px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Hero Content */
+
+.student-hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(1150px, 88%);
+    margin: auto;
+    padding: 90px 0;
+    color: var(--student-white);
+    animation: studentFadeUp 0.8s ease;
+}
+
+.student-eyebrow,
+.student-tag,
+.student-mini-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--student-primary);
+}
+
+.student-eyebrow {
+    color: #ffffff;
+    padding: 9px 17px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    margin-bottom: 22px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(5px);
+}
+
+.student-hero-content h1 {
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.12;
+    font-weight: 800;
+    margin-bottom: 22px;
+    max-width: 750px;
+    color: #fff;
+}
+
+.student-hero-content h1 span {
+    color: #ffb8ba;
+}
+
+.student-hero-content > p {
+    max-width: 590px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Primary Button */
+
+.student-primary-btn,
+.student-outline-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.student-primary-btn {
+    background: var(--student-primary);
+    color: #fff;
+    border: 1px solid var(--student-primary);
+}
+
+.student-primary-btn i {
+    transition: transform 0.3s ease;
+}
+
+.student-primary-btn:hover {
+    background: var(--student-dark);
+    border-color: var(--student-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(181, 18, 24, 0.22);
+}
+
+.student-primary-btn:hover i {
+    transform: translateY(4px);
+}
+
+/* Hero Animation */
+
+@keyframes studentFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.student-container {
+    width: min(1150px, 88%);
+    margin: auto;
+}
+
+.student-stories-section,
+.student-finance-section,
+.student-facilities-section {
+    padding: 85px 0;
+}
+
+.student-stories-section {
+    background: #fff;
+}
+
+.student-section-heading {
+    max-width: 700px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.student-section-heading h2 {
+    color: var(--student-text);
+    font-size: clamp(29px, 3.5vw, 40px);
+    line-height: 1.25;
+    font-weight: 800;
+    margin: 13px 0;
+}
+
+.student-section-heading h2 span {
+    color: var(--student-primary);
+}
+
+.student-section-heading > p {
+    color: var(--student-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.student-subheading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.student-mini-label {
+    color: var(--student-blue);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.student-subheading h3 {
+    font-size: 25px;
+    color: var(--student-text);
+    margin-top: 7px;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 23px;
+}
+
+.testimonial-card {
+    position: relative;
+    padding: 30px 26px;
+    background: #fff;
+    border: 1px solid #ececf1;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(24, 38, 65, 0.045);
+    transition: 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(24, 38, 65, 0.1);
+    border-color: rgba(181, 18, 24, 0.2);
+}
+
+.testimonial-quote {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--student-primary);
+    background: #fff0f0;
+    border-radius: 10px;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card > p {
+    color: #626975;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 100px;
+}
+
+.testimonial-person {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-top: 20px;
+    margin-top: 18px;
+    border-top: 1px solid #eeeeee;
+}
+
+.testimonial-avatar {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff0f0;
+    color: var(--student-primary);
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.testimonial-person h4 {
+    color: var(--student-text);
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.testimonial-person span {
+    color: var(--student-muted);
+    font-size: 12px;
+}
+
+.student-alumni-block {
+    margin-top: 75px;
+}
+
+.alumni-heading {
+    align-items: center;
+}
+
+.alumni-heading-note {
+    font-size: 13px;
+    color: var(--student-muted);
+}
+
+.alumni-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.alumni-card {
+    text-align: center;
+    padding: 25px 12px;
+    background: var(--student-light);
+    border: 1px solid #edf0f5;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.alumni-card:hover {
+    background: #fff;
+    border-color: rgba(181, 18, 24, 0.25);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(24, 38, 65, 0.08);
+}
+
+.alumni-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    color: var(--student-primary);
+    background: #fff0f0;
+    font-size: 20px;
+}
+
+.alumni-card h4 {
+    color: var(--student-text);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.alumni-card p {
+    color: var(--student-primary);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.alumni-card > span {
+    display: block;
+    color: var(--student-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.student-finance-section {
+    background: var(--student-light);
+}
+
+.finance-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.finance-card {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid #e9eaf0;
+    border-radius: 14px;
+    box-shadow: 0 8px 28px rgba(24, 38, 65, 0.045);
+    transition: 0.3s ease;
+}
+
+.finance-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(24, 38, 65, 0.09);
+}
+
+.finance-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--student-primary);
+    background: #fff0f0;
+    border-radius: 12px;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.finance-label {
+    color: var(--student-blue);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.finance-card h3 {
+    color: var(--student-text);
+    font-size: 25px;
+    margin: 10px 0 13px;
+}
+
+.finance-card > p {
+    color: var(--student-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.finance-card ul {
+    list-style: none;
+    margin: 23px 0;
+}
+
+.finance-card ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 10px 0;
+    color: #4d5561;
+    font-size: 13px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.finance-card ul li i {
+    color: #21945b;
+    margin-top: 3px;
+}
+
+.finance-card .finance-note {
+    padding: 13px;
+    background: #f7f8fc;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.loan-feature {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.loan-feature > i {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--student-blue);
+    background: #edf4ff;
+    border-radius: 9px;
+    font-size: 17px;
+}
+
+.loan-feature h4 {
+    color: var(--student-text);
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.loan-feature p {
+    color: var(--student-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.finance-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 13px 20px;
+    color: #fff;
+    background: var(--student-primary);
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.finance-btn:hover {
+    background: var(--student-dark);
+    transform: translateY(-3px);
+}
+
+.student-facilities-section {
+    background: #fff;
+}
+
+.facilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.facility-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #e9eaf0;
+    border-radius: 11px;
+    box-shadow: 0 7px 25px rgba(24, 38, 65, 0.045);
+    transition: 0.3s ease;
+}
+
+.facility-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(24, 38, 65, 0.11);
+}
+
+.facility-image {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+    background: #e9edf4;
+}
+
+.facility-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.facility-card:hover .facility-image img {
+    transform: scale(1.08);
+}
+
+.facility-number {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    padding: 7px 11px;
+    color: #fff;
+    background: var(--student-primary);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.facility-content {
+    position: relative;
+    padding: 25px 19px 22px;
+}
+
+.facility-icon {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -47px;
+    margin-bottom: 18px;
+    position: relative;
+    background: var(--student-primary);
+    color: #fff;
+    border: 4px solid #fff;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+.facility-content h3 {
+    color: var(--student-text);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.facility-content p {
+    color: var(--student-muted);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.student-cta-section {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 6%;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(120deg, #850d13, #b51218 55%, #174a8b);
+}
+
+.student-cta-section::before,
+.student-cta-section::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 45px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+}
+
+.student-cta-section::before {
+    left: -100px;
+    top: -150px;
+}
+
+.student-cta-section::after {
+    right: -100px;
+    bottom: -180px;
+}
+
+.student-cta-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+    margin: auto;
+}
+
+.student-cta-content .student-tag {
+    color: #ffd6d7;
+}
+
+.student-cta-content h2 {
+    font-size: clamp(29px, 4vw, 43px);
+    line-height: 1.25;
+    margin: 17px 0;
+}
+
+.student-cta-content h2 span {
+    color: #ffd1d2;
+}
+
+.student-cta-content > p {
+    max-width: 600px;
+    margin: 0 auto 28px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.student-cta-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.student-cta-buttons .student-primary-btn {
+    background: #fff;
+    border-color: #fff;
+    color: var(--student-primary);
+}
+
+.student-cta-buttons .student-primary-btn:hover {
+    background: #f6f6f6;
+    border-color: #f6f6f6;
+}
+
+.student-outline-btn {
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+}
+
+.student-outline-btn:hover {
+    background: #fff;
+    color: var(--student-primary);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 1000px) {
+    .testimonial-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .testimonial-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .alumni-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .facilities-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .student-hero {
+        min-height: 440px;
+    }
+
+    .student-hero-content {
+        padding: 75px 0;
+    }
+
+    .student-stories-section,
+    .student-finance-section,
+    .student-facilities-section {
+        padding: 65px 0;
+    }
+
+    .finance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .finance-card {
+        padding: 28px;
+    }
+
+    .student-section-heading {
+        margin-bottom: 38px;
+    }
+
+    .student-alumni-block {
+        margin-top: 55px;
+    }
+}
+
+@media (max-width: 550px) {
+    .student-container {
+        width: 90%;
+    }
+
+    .student-hero {
+        min-height: 410px;
+    }
+
+    .student-hero-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+    }
+
+    .student-hero-content {
+        padding: 65px 0;
+    }
+
+    .student-hero-content h1 {
+        font-size: 39px;
+    }
+
+    .student-hero-content > p {
+        font-size: 14px;
+    }
+
+    .student-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .student-subheading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .student-subheading h3 {
+        font-size: 21px;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card:last-child {
+        grid-column: auto;
+    }
+
+    .testimonial-card > p {
+        min-height: auto;
+    }
+
+    .alumni-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .alumni-heading-note {
+        display: none;
+    }
+
+    .facilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .facility-image {
+        height: 220px;
+    }
+
+    .finance-card {
+        padding: 23px;
+    }
+
+    .finance-card h3 {
+        font-size: 22px;
+    }
+
+    .student-cta-section {
+        padding: 65px 5%;
+    }
+
+    .student-cta-content h2 {
+        font-size: 30px;
+    }
+
+    .student-cta-content > p {
+        font-size: 14px;
+    }
+
+    .student-cta-buttons {
+        flex-direction: column;
+    }
+
+    .student-cta-buttons a {
+        width: 100%;
+        max-width: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .student-hero-photo img,
+    .student-stories-section *,
+    .student-finance-section *,
+    .student-facilities-section *,
+    .student-cta-section * {
+        transition: none !important;
+    }
+
+    .student-hero-content {
+        animation: none;
+    }
+}

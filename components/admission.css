@@ -1,0 +1,475 @@
+.admission-page {
+    background: #f7f8fc;
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.admission-hero {
+    background: linear-gradient(120deg, #850d13, #b51218);
+    padding: 75px 6%;
+    text-align: center;
+    color: var(--white);
+}
+
+.admission-hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.admission-hero-content span {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #ffd9d9;
+}
+
+.admission-hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.admission-hero-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #ffeaea;
+}
+
+.admission-section {
+    padding: 65px 6%;
+}
+
+.admission-container {
+    max-width: 1100px;
+    margin: auto;
+    background: var(--white);
+    padding: 45px;
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+.admission-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admission-heading span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.admission-heading h2 {
+    font-size: 30px;
+    margin: 10px 0;
+    color: #222;
+}
+
+.admission-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.admission-progress {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    margin: 0 auto 50px;
+    max-width: 850px;
+}
+
+.admission-progress::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 12%;
+    width: 76%;
+    height: 3px;
+    background: #e5e5e5;
+}
+
+.progress-step {
+    position: relative;
+    z-index: 1;
+    width: 25%;
+    text-align: center;
+}
+
+.progress-step span {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    border-radius: 50%;
+    background: #e8e8e8;
+    color: #777;
+    font-weight: 700;
+    border: 3px solid white;
+}
+
+.progress-step p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #777;
+    font-weight: 600;
+}
+
+.progress-step.active span,
+.progress-step.completed span {
+    background: var(--primary);
+    color: white;
+}
+
+.progress-step.active p,
+.progress-step.completed p {
+    color: var(--primary);
+}
+
+.form-step {
+    display: none;
+}
+
+.form-step.active {
+    display: block;
+}
+
+.form-section-heading {
+    margin-bottom: 30px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #eee;
+}
+
+.form-section-heading h3 {
+    font-size: 22px;
+    color: #252525;
+    margin-bottom: 7px;
+}
+
+.form-section-heading p {
+    font-size: 14px;
+    color: #777;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 23px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #383838;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    background: #fff;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(181, 18, 24, 0.08);
+}
+
+.form-group input[type="file"] {
+    padding: 10px;
+    background: #fafafa;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.next-btn,
+.back-btn,
+.submit-btn {
+    border: none;
+    padding: 13px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+.next-btn,
+.submit-btn {
+    background: var(--primary);
+    color: white;
+    margin-left: auto;
+}
+
+.next-btn:hover,
+.submit-btn:hover {
+    background: var(--dark-red);
+    transform: translateY(-2px);
+}
+
+.back-btn {
+    background: #eeeeee;
+    color: #333;
+}
+
+.back-btn:hover {
+    background: #ddd;
+}
+
+.payment-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.payment-info,
+.qr-payment {
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.payment-info h4,
+.qr-payment h4 {
+    font-size: 18px;
+    margin-bottom: 22px;
+    color: #292929;
+}
+
+.payment-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.payment-detail span {
+    color: #777;
+}
+
+.payment-detail strong {
+    color: #333;
+    text-align: right;
+}
+
+.payment-note {
+    background: #fff4f4;
+    color: var(--dark-red);
+    padding: 13px;
+    margin-top: 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.qr-payment {
+    text-align: center;
+}
+
+.qr-placeholder {
+    width: 190px;
+    height: 190px;
+    margin: auto;
+    border: 2px dashed #d7a0a0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #fff8f8;
+    color: var(--primary);
+}
+
+.qr-placeholder i {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.qr-placeholder p {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.qr-placeholder span {
+    font-size: 11px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.upi-detail {
+    margin-top: 17px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+.payment-fields {
+    margin-top: 30px;
+}
+
+.payment-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff8e8;
+    color: #8a6200;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.payment-status i {
+    font-size: 18px;
+}
+
+.declaration {
+    margin-top: 25px;
+    padding: 18px;
+    background: #f8f8f8;
+    border-radius: 6px;
+}
+
+.declaration label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #444;
+    cursor: pointer;
+}
+
+.declaration input {
+    margin-top: 4px;
+    accent-color: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .admission-hero {
+        padding: 55px 5%;
+    }
+
+    .admission-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .admission-section {
+        padding: 40px 4%;
+    }
+
+    .admission-container {
+        padding: 30px 20px;
+    }
+
+    .admission-heading h2 {
+        font-size: 25px;
+    }
+
+    .progress-step p {
+        font-size: 11px;
+    }
+
+    .progress-step span {
+        width: 36px;
+        height: 36px;
+    }
+
+    .admission-progress::before {
+        top: 17px;
+    }
+
+    .payment-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .admission-hero-content h1 {
+        font-size: 25px;
+    }
+
+    .admission-hero-content p {
+        font-size: 14px;
+    }
+
+    .admission-container {
+        padding: 25px 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .progress-step p {
+        font-size: 9px;
+    }
+
+    .progress-step span {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .admission-progress::before {
+        top: 15px;
+    }
+
+    .form-navigation {
+        margin-top: 30px;
+    }
+
+    .next-btn,
+    .back-btn,
+    .submit-btn {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+
+    .payment-info,
+    .qr-payment {
+        padding: 18px;
+    }
+}
